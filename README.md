@@ -240,7 +240,7 @@ Ces adaptations ont nécessité des ajustements dimensionnels et la création de
 
 ### 5.1. La pince
 
-![Pince du bras robotique](IMG_20260901_143706.jpg)
+![Pince du bras robotique](IMG_20260901_143723.jpg)
 
 **Description :**
 
