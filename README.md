@@ -224,7 +224,7 @@ Si aucun message `"J,..."` n’est reçu de la Nano pendant 500 ms, la LED d’a
 
 ### 5.1. La pince
 
-![Pince du bras robotique](IMG_20260901_143706.jpg)
+![Pince du bras robotique](IMG_20260901_143723.jpg)
 
 **Description :**
 
@@ -605,7 +605,7 @@ L’animation de démarrage et les retours lumineux améliorent l’expérience 
 
 ---
 
-**Auteur** : [Votre nom]  
+**Auteur** : [Ab_Steph]  
 **Date** : 1er septembre 2026  
 **Version** : 4.1 (paramètres de suivi mis à jour, servo DS3218, photos intégrées)
 ```
