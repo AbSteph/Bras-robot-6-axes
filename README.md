@@ -222,9 +222,25 @@ Si aucun message `"J,..."` n’est reçu de la Nano pendant 500 ms, la LED d’a
 
 ## 5. Description détaillée du matériel
 
+**Conception & Crédits :**
+
+Ce projet est basé sur les designs open‑source de **Toolbox Robotics** ([toolboxrobotics.com](https://toolboxrobotics.com)). Les fichiers STL originaux ont servi de base mécanique :
+
+- **Bras robotique** : modèle **EB‑15**
+- **Pince** : modèle **EBG‑20**
+
+J’ai apporté des modifications significatives à la pince (EBG‑20) pour y intégrer :
+
+- Un **module ESP32‑CAM** (pour la vision et le suivi de couleur)
+- Un **capteur à ultrasons HC‑SR04** (pour la détection d’obstacles)
+
+Ces adaptations ont nécessité des ajustements dimensionnels et la création de supports dédiés pour fixer ces composants tout en conservant un encombrement minimal.
+
+---
+
 ### 5.1. La pince
 
-![Pince du bras robotique](IMG_20260901_143723.jpg)
+![Pince du bras robotique](IMG_20260901_143706.jpg)
 
 **Description :**
 
@@ -279,6 +295,7 @@ Le « cerveau » du robot est monté sous la planche de support, sur une archite
   - Le second délivre la tension nécessaire à l’Arduino Mega (5 V).
 - Un **ventilateur** est monté au‑dessus des drivers pour évacuer la chaleur.
 
+---
 ---
 
 ## 6. Conseils de fiabilité et de sécurité
@@ -603,9 +620,13 @@ Ce bras robotique est un projet complet, modulaire et évolutif. Grâce à la s�
 
 L’animation de démarrage et les retours lumineux améliorent l’expérience utilisateur, tandis que la validation des trames et la gestion robuste des boutons garantissent un fonctionnement fiable. Les paramètres de suivi optimisés offrent un meilleur comportement en conditions réelles.
 
+**Remerciements :**
+
+Un grand merci à **Toolbox Robotics** ([toolboxrobotics.com](https://toolboxrobotics.com)) pour la mise à disposition des designs originaux du bras EB‑15 et de la pince EBG‑20, qui ont servi de base mécanique à ce projet. Leur travail open‑source a grandement facilité le développement de cette version personnalisée.
+
 ---
 
 **Auteur** : [Ab_Steph]  
 **Date** : 1er septembre 2026  
-**Version** : 4.1 (paramètres de suivi mis à jour, servo DS3218, photos intégrées)
+**Version** : 4.2 (crédits Toolbox Robotics, modifications pince détaillées)ivi mis à jour, servo DS3218, photos intégrées)
 ```
